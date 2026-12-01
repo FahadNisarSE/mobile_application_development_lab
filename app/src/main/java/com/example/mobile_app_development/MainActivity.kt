@@ -17,7 +17,10 @@ class MainActivity : ComponentActivity() {
         setContent {
             Mobile_app_developmentTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    StudyPlannerScreen(modifier = Modifier.padding(innerPadding))
+                    StudentDirectory(
+                        students = sampleStudents,
+                        modifier = Modifier.padding(innerPadding)
+                    )
                 }
             }
         }
